@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		QctfgH8NQueMztVbMZnkcggQr20=
+		jM69p5ShhTz15EI1SN0DzhyEZRM=
 		</data>
 		<key>Headers/AFSDAnimatedImage.h</key>
 		<data>
@@ -46,47 +46,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		h4a5nvs/QRiMpCRy5/Wo82rgomc=
+		DJQNIhCY1UIQlp1Slx3GxNRqluE=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		uebXsfM5Ru4tdRKv/WCZMJVB1bA=
+		bSWqpykEvE+pwIn3Hyr39UNA4Yc=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		FILD94EvrKK70rZtsvsR0Y3WW9c=
+		iuCd3ek4jlKsPdKz3j5Cs+hjpnY=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		qfH0ubG/r+t9I75FJ/qt4bqWcms=
+		CXoRBtZI+4FqxJ7jy75cEw50oQA=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		FILD94EvrKK70rZtsvsR0Y3WW9c=
+		iuCd3ek4jlKsPdKz3j5Cs+hjpnY=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		RqawLb9aT2clKK7Y+HI/wnhCcZ4=
+		nJOmrDyPtdPlnYvFblO2MLQ2oi4=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		uebXsfM5Ru4tdRKv/WCZMJVB1bA=
+		bSWqpykEvE+pwIn3Hyr39UNA4Yc=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		gV6KOvRdWPLZlZ6AYhmiuqERh38=
+		T7TCLQrpfWfDMhWTWMe3v5KYM9A=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		TA/GD6im3g2dsguREK0uUfRzhWY=
+		jwMeyrclneOS2Fk3nEXPZNcu31E=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		gV6KOvRdWPLZlZ6AYhmiuqERh38=
+		T7TCLQrpfWfDMhWTWMe3v5KYM9A=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		neLeDomZT7UTkBjqq3meysLkwGo=
+		Naos75Tz6dew/vlhs0QCfYYOQTM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -96,9 +96,17 @@
 		<data>
 		GJac+dVXIsaYvKiEYepprG+y0Wc=
 		</data>
+		<key>bannerDefaultAsset-300x250-jp.png</key>
+		<data>
+		CxRjGwP09SRTKxnboAtzYER5Lxo=
+		</data>
 		<key>bannerDefaultAsset-300x250.png</key>
 		<data>
 		q5hRFoDlejCH+ffqMvSG+N+cpX0=
+		</data>
+		<key>bannerDefaultAsset-320x100-jp.png</key>
+		<data>
+		FcHJIEz7kLjLm8reBAkJrHC3BaY=
 		</data>
 		<key>bannerDefaultAsset-320x100.png</key>
 		<data>
@@ -166,7 +174,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			db4cqko4Rh3WczFJ5XK9Vg9CmqgzsTqV94Msp83FlKY=
+			462/oRoQ2R8764s9eM4GAsL84xTkXQQrWVuOTOcvObY=
 			</data>
 		</dict>
 		<key>Headers/AFSDAnimatedImage.h</key>
@@ -236,70 +244,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KuoQ1ml6B2sX0TwSFrome9B/KYcyOFHTK7s02Sy9mb4=
+			s1MScvFYeSDJCJopMD69UQcCqDqF6rPoqSqQHioqE3w=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BRrYxvsr+gHCULnxRaYV28quOsFGdVAvgz6fbv0NScc=
+			+WKuIxBSq/NIrGtBV1xA+wF3RYrsb/rs0/ByZXRmngg=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SlaeBG5iimYVfa6MNF57nknUIROk9x5kTr6dgp8rEEI=
+			LYCMjd3Hz/DiLmm7KcWO5QM/HTv/G9aO6VrlVcMyae4=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BRrYxvsr+gHCULnxRaYV28quOsFGdVAvgz6fbv0NScc=
+			+WKuIxBSq/NIrGtBV1xA+wF3RYrsb/rs0/ByZXRmngg=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tFlR6b+MFaMec0kRo6VuTnjG2ApSdJgDj6Z8/EJXp4g=
+			+P9LV/We/3rcAAMU1S8ZGnhm6epH9JhSLWHfei2I1XI=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KuoQ1ml6B2sX0TwSFrome9B/KYcyOFHTK7s02Sy9mb4=
+			s1MScvFYeSDJCJopMD69UQcCqDqF6rPoqSqQHioqE3w=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sRHzQVXpMuffSMydrx/TRIMB4ZzzydgtbfRphQU5QdA=
+			LfyWFVHj0f3WeHQ1b+TY3ggX9DHEVPLzSQbyi0SqMPQ=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9KlD14b+sphGo4zTKKzsQSbUEX33ZKtrfk1VNgsplkE=
+			8BloR+dH8x015mgQOHeGWAsPcG8dvmu9EUA8B5/XMgM=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sRHzQVXpMuffSMydrx/TRIMB4ZzzydgtbfRphQU5QdA=
+			LfyWFVHj0f3WeHQ1b+TY3ggX9DHEVPLzSQbyi0SqMPQ=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			r5Q4twzsxdSY2+YgR0i3bX14g4y8mcDzsFptl4GeWOI=
+			c+7CZQYfUBulPq5p14cK41lLbSbps33ce7zPFtyLKbY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -316,11 +324,25 @@
 			9WXRO1Lg23YUZl9x4KVqlooZRGIJzNTezDMeWY03Lvc=
 			</data>
 		</dict>
+		<key>bannerDefaultAsset-300x250-jp.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			b/VlTtW2RpaAi/UxSA2hHx6I7VP8hajk03OtBaneh/k=
+			</data>
+		</dict>
 		<key>bannerDefaultAsset-300x250.png</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			8Jk4CHAuIs/5MABIsVoowA96lc4dDFiqXTnNDxbD9jc=
+			</data>
+		</dict>
+		<key>bannerDefaultAsset-320x100-jp.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+5Bnk3JeY3nphSYbBu8i+Z7wmtvB/qt4Cr5XC3EEV2Q=
 			</data>
 		</dict>
 		<key>bannerDefaultAsset-320x100.png</key>
