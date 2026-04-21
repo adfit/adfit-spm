@@ -15385,281 +15385,6 @@
         ]
       },
       {
-        "kind": "TypeDecl",
-        "name": "ThreadSafe",
-        "printedName": "ThreadSafe",
-        "children": [
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(wrappedValue:lock:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ThreadSafe",
-                "printedName": "AdFitSDK.ThreadSafe<τ_0_0>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "usr": "s:8AdFitSDK10ThreadSafeC"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "GenericTypeParam",
-                "printedName": "τ_0_0"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "NSLock",
-                "printedName": "Foundation.NSLock",
-                "hasDefaultArg": true,
-                "usr": "c:objc(cs)NSLock"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:8AdFitSDK10ThreadSafeC12wrappedValue4lockACyxGx_So6NSLockCtcfc",
-            "mangledName": "$s8AdFitSDK10ThreadSafeC12wrappedValue4lockACyxGx_So6NSLockCtcfc",
-            "moduleName": "AdFitSDK",
-            "genericSig": "<τ_0_0>",
-            "sugared_genericSig": "<Value>",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Var",
-            "name": "wrappedValue",
-            "printedName": "wrappedValue",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "GenericTypeParam",
-                "printedName": "τ_0_0"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:8AdFitSDK10ThreadSafeC12wrappedValuexvp",
-            "mangledName": "$s8AdFitSDK10ThreadSafeC12wrappedValuexvp",
-            "moduleName": "AdFitSDK",
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:8AdFitSDK10ThreadSafeC12wrappedValuexvg",
-                "mangledName": "$s8AdFitSDK10ThreadSafeC12wrappedValuexvg",
-                "moduleName": "AdFitSDK",
-                "genericSig": "<τ_0_0>",
-                "sugared_genericSig": "<Value>",
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:8AdFitSDK10ThreadSafeC12wrappedValuexvs",
-                "mangledName": "$s8AdFitSDK10ThreadSafeC12wrappedValuexvs",
-                "moduleName": "AdFitSDK",
-                "genericSig": "<τ_0_0>",
-                "sugared_genericSig": "<Value>",
-                "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:8AdFitSDK10ThreadSafeC12wrappedValuexvM",
-                "mangledName": "$s8AdFitSDK10ThreadSafeC12wrappedValuexvM",
-                "moduleName": "AdFitSDK",
-                "genericSig": "<τ_0_0>",
-                "sugared_genericSig": "<Value>",
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "projectedValue",
-            "printedName": "projectedValue",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ThreadSafe",
-                "printedName": "AdFitSDK.ThreadSafe<τ_0_0>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "usr": "s:8AdFitSDK10ThreadSafeC"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:8AdFitSDK10ThreadSafeC14projectedValueACyxGvp",
-            "mangledName": "$s8AdFitSDK10ThreadSafeC14projectedValueACyxGvp",
-            "moduleName": "AdFitSDK",
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ThreadSafe",
-                    "printedName": "AdFitSDK.ThreadSafe<τ_0_0>",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "GenericTypeParam",
-                        "printedName": "τ_0_0"
-                      }
-                    ],
-                    "usr": "s:8AdFitSDK10ThreadSafeC"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:8AdFitSDK10ThreadSafeC14projectedValueACyxGvg",
-                "mangledName": "$s8AdFitSDK10ThreadSafeC14projectedValueACyxGvg",
-                "moduleName": "AdFitSDK",
-                "genericSig": "<τ_0_0>",
-                "sugared_genericSig": "<Value>",
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Function",
-            "name": "withLocked",
-            "printedName": "withLocked(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "GenericTypeParam",
-                "printedName": "τ_1_0"
-              },
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(inout τ_0_0) -> τ_1_0",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_1_0"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "typeAttributes": [
-                  "noescape"
-                ]
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:8AdFitSDK10ThreadSafeC10withLockedyqd__qd__xzXElF",
-            "mangledName": "$s8AdFitSDK10ThreadSafeC10withLockedyqd__qd__xzXElF",
-            "moduleName": "AdFitSDK",
-            "genericSig": "<τ_0_0, τ_1_0>",
-            "sugared_genericSig": "<Value, T>",
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "DiscardableResult"
-            ],
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:8AdFitSDK10ThreadSafeC",
-        "mangledName": "$s8AdFitSDK10ThreadSafeC",
-        "moduleName": "AdFitSDK",
-        "genericSig": "<τ_0_0>",
-        "sugared_genericSig": "<Value>",
-        "declAttributes": [
-          "Final",
-          "AccessControl",
-          "PropertyWrapper",
-          "RawDocComment"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
         "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
@@ -42003,21 +41728,28 @@
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/CookieManager.swift",
       "kind": "StringLiteral",
-      "offset": 313,
+      "offset": 319,
       "length": 13,
       "value": "\"ad.daum.net\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/CookieManager.swift",
+      "kind": "StringLiteral",
+      "offset": 371,
+      "length": 14,
+      "value": "\"ds.kakao.com\""
+    },
+    {
+      "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/CookieManager.swift",
       "kind": "Array",
-      "offset": 359,
+      "offset": 418,
       "length": 17,
       "value": "[\"aid\", \"aid_ts\"]"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/CookieManager.swift",
       "kind": "StringLiteral",
-      "offset": 403,
+      "offset": 462,
       "length": 15,
       "value": "\"adfit_cookies\""
     },
@@ -42129,21 +41861,28 @@
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Views\/AdFitMediaView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2468,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Views\/AdFitMediaView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2511,
+      "offset": 1480,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Views\/AdFitMediaView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2561,
+      "offset": 2748,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Views\/AdFitMediaView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2791,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Views\/AdFitMediaView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2841,
       "length": 5,
       "value": "false"
     },
@@ -43501,35 +43240,35 @@
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Friend\/Controller\/FeedMediaController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6580,
+      "offset": 7406,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Friend\/Controller\/FeedMediaController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6622,
+      "offset": 7448,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Friend\/Controller\/FeedMediaController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6673,
+      "offset": 7499,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Friend\/Controller\/FeedMediaController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6771,
+      "offset": 7597,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Friend\/Controller\/FeedMediaController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6809,
+      "offset": 7635,
       "length": 2,
       "value": "44"
     },
@@ -44433,97 +44172,97 @@
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
       "offset": 221,
-      "length": 45,
-      "value": "\"https:\/\/display-test.ad.daum.net\/sdk\/banner\""
+      "length": 42,
+      "value": "\"https:\/\/serv.dev.ds.kakao.com\/sdk\/banner\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 316,
-      "length": 45,
-      "value": "\"https:\/\/display-test.ad.daum.net\/sdk\/native\""
+      "offset": 313,
+      "length": 42,
+      "value": "\"https:\/\/serv.dev.ds.kakao.com\/sdk\/native\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 408,
-      "length": 46,
-      "value": "\"https:\/\/display-test.ad.daum.net\/sdk\/app-nas\""
+      "offset": 402,
+      "length": 43,
+      "value": "\"https:\/\/serv.dev.ds.kakao.com\/sdk\/app-nas\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 501,
+      "offset": 492,
       "length": 46,
       "value": "\"https:\/\/display-stage.ad.daum.net\/sdk\/banner\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 589,
+      "offset": 580,
       "length": 46,
       "value": "\"https:\/\/display-stage.ad.daum.net\/sdk\/native\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 684,
-      "length": 40,
-      "value": "\"https:\/\/display.ad.daum.net\/sdk\/banner\""
+      "offset": 675,
+      "length": 38,
+      "value": "\"https:\/\/serv.ds.kakao.com\/sdk\/banner\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 773,
-      "length": 40,
-      "value": "\"https:\/\/display.ad.daum.net\/sdk\/native\""
+      "offset": 762,
+      "length": 38,
+      "value": "\"https:\/\/serv.ds.kakao.com\/sdk\/native\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 859,
-      "length": 41,
-      "value": "\"https:\/\/display.ad.daum.net\/sdk\/app-nas\""
+      "offset": 846,
+      "length": 39,
+      "value": "\"https:\/\/serv.ds.kakao.com\/sdk\/app-nas\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 955,
+      "offset": 940,
       "length": 41,
       "value": "\"https:\/\/serv-us.ds.kakao.com\/sdk\/banner\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 1047,
+      "offset": 1032,
       "length": 41,
       "value": "\"https:\/\/serv-jp.ds.kakao.com\/sdk\/banner\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 1132,
+      "offset": 1117,
       "length": 31,
       "value": "\"http:\/\/localhost:8000\/sdk\/nas\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 1212,
+      "offset": 1197,
       "length": 39,
       "value": "\"https:\/\/kyson.devel.kakao.com\/sdk\/sal\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "StringLiteral",
-      "offset": 1299,
+      "offset": 1284,
       "length": 33,
       "value": "\"https:\/\/kyson.kakao.com\/sdk\/sal\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/API\/Api.swift",
       "kind": "BooleanLiteral",
-      "offset": 13004,
+      "offset": 13241,
       "length": 5,
       "value": "false"
     },
@@ -48395,76 +48134,76 @@
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "StringLiteral",
       "offset": 641,
-      "length": 7,
-      "value": "\"1.0.4\""
+      "length": 8,
+      "value": "\"26.4.1\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 813,
+      "offset": 814,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 855,
+      "offset": 856,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 905,
+      "offset": 906,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 955,
+      "offset": 956,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 1007,
+      "offset": 1008,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "FloatLiteral",
-      "offset": 1073,
+      "offset": 1074,
       "length": 4,
       "value": "0.72"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 1498,
+      "offset": 1499,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 1522,
+      "offset": 1523,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "BooleanLiteral",
-      "offset": 1446,
+      "offset": 1447,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/AdFit.swift",
       "kind": "Dictionary",
-      "offset": 1657,
+      "offset": 1658,
       "length": 3,
       "value": "[]"
     },
@@ -49339,7 +49078,7 @@
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/ViewControllers\/FeedbackWebBrowserViewController.swift",
       "kind": "StringLiteral",
-      "offset": 10697,
+      "offset": 10801,
       "length": 9015,
       "value": "\"        <!DOCTYPE html>\n         <html lang=\"ko\">\n\n           <head>\n             <meta charset=\"utf-8\">\n             <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n             <meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\">\n             <title>유저피드백<\/title>\n             <link href=\"..\/..\/css\/common.css\" rel=\"stylesheet\">\n             <script src=\"..\/..\/js\/main.js\"><\/script>\n           <\/head>\n\n           <body>\n             <div class=\"container-doc\">\n               <div class=\"doc-header\">\n                 <div class=\"inner_header\">\n                   <h1 class=\"doc-title\">신고하기<\/h1>\n                   <div class=\"head_util\"> <button type=\"button\" class=\"btn_close\"> <span class=\"ico_comm ico_close\">페이지 닫기<\/span> <\/button> <\/div>\n                 <\/div>\n               <\/div>\n               <main class=\"doc-main\">\n                 <article class=\"content-article\">\n                   <div class=\"wrap_request\">\n                     <h2 class=\"tit_g\">신고 사유를 선택해 주세요.<\/h2>\n                     <div class=\"info_notice\"> <strong class=\"tit_notice\"> <span class=\"ico_comm ico_info\"><\/span>주의사항 <\/strong>\n                       <p class=\"desc_notice\">신고하시면 운영정책 위반 여부를 확인하기 위해 카카오광고팀으로 접수됩니다. 허위로 신고할 경우 서비스 이용이 제한될 수 있으니 유의해 주세요.<\/p>\n                     <\/div>\n                     <div class=\"info_request\"> <strong class=\"screen_out\">신고 사유 선택 리스트<\/strong>\n                       <ul class=\"list_option\">\n                         <li aria-expanded=\"false\" class=\"\">\n                           <!-- [개발] 옵션 선택 & 확장 컨텐츠 있을 경우 open 클래스 추가 , aria-expanded=true로 변경해주세요. -->\n                           <div class=\"item_choice\"> <input type=\"radio\" id=\"requestOption0\" name=\"requestOption\" class=\"inp_radio\" checked=\"checked\"> <label for=\"requestOption0\" class=\"lab_choice\"> <span class=\"ico_comm ico_radio\"><\/span> <span class=\"txt_choice\">선정 ∙ 폭력 ∙ 유해 콘텐츠<\/span> <\/label> <\/div>\n                         <\/li>\n                         <li aria-expanded=\"false\" class=\"\">\n                           <!-- [개발] 옵션 선택 & 확장 컨텐츠 있을 경우 open 클래스 추가 , aria-expanded=true로 변경해주세요. -->\n                           <div class=\"item_choice\"> <input type=\"radio\" id=\"requestOption1\" name=\"requestOption\" class=\"inp_radio\"> <label for=\"requestOption1\" class=\"lab_choice\"> <span class=\"ico_comm ico_radio\"><\/span> <span class=\"txt_choice\">불법 콘텐츠<\/span> <span class=\"ico_comm ico_fold\"><\/span> <\/label> <\/div>\n                           <div class=\"detail_select\">\n                             <p class=\"desc_info\">카카오 정책 및 광고 법령에 위반되는 광고는 제한되며, 신고 내용을 아래에 기재해 주시면 운영정책에 따른 조치를 적용하겠습니다.<\/p>\n                             <div class=\"box_txtinp\">\n                               <div class=\"item_tfarea\"> <textarea class=\"tf_area\" maxlength=\"500\" placeholder=\"불법 콘텐츠 신고 사유를 입력해 주세요.\" style=\"height:20px\"><\/textarea><!-- [개발] 줄바꿈시 인라인스타일 높이값 +20px만큼 늘어나게 조절해주세요.(기본값 20px,2줄 40px ~) -->\n                               <\/div>\n                               <div class=\"count_num\"> <span class=\"screen_out\">현재 글자 수 : <\/span>0\/<span class=\"screen_out\">총 입력 가능 글자 수 : <\/span>500 <\/div>\n                             <\/div>\n                           <\/div>\n                         <\/li>\n                         <li aria-expanded=\"false\" class=\"\">\n                           <!-- [개발] 옵션 선택 & 확장 컨텐츠 있을 경우 open 클래스 추가 , aria-expanded=true로 변경해주세요. -->\n                           <div class=\"item_choice\"> <input type=\"radio\" id=\"requestOption2\" name=\"requestOption\" class=\"inp_radio\"> <label for=\"requestOption2\" class=\"lab_choice\"> <span class=\"ico_comm ico_radio\"><\/span> <span class=\"txt_choice\">사기 ∙ 사칭 의심 신고<\/span> <span class=\"ico_comm ico_fold\"><\/span> <\/label> <\/div>\n                           <div class=\"detail_select\">\n                             <p class=\"desc_info\">카카오는 광고 서비스 플랫폼 제공자로서, 광고를 통해 이용자가 거래 과정에서 받은 피해 사실이 확인되는 경우 해당 사업자에게 카카오비즈니스 이용약관 및 카카오광고 운영정책에 따른 조치를 적용하겠습니다.<br>다만 카카오는 거래의 당사자가 아니기 때문에 광고 클릭 후 해당 사이트에서 이뤄진 거래에 대해서는 확인 및 중개 도움을 드리기 어렵습니다.<\/p>\n                             <div class=\"item_link\"> <a href=\"#none\" target=\"_blank\" class=\"link_guide\"><span class=\"screen_out\">새창열림,<\/span>피해구제신청 자세히보기<\/a> <\/div>\n                             <div class=\"box_fileinp\">\n                               <div class=\"item_tit\"> <strong class=\"tit_item\">사진 첨부 <em class=\"txt_count\">(1\/3)<\/em><\/strong> <em class=\"emph_point\">*<\/em> <\/div>\n                               <div class=\"area_filelist\">\n                                 <div class=\"item_fileinp\"> <label for=\"inpFile\" class=\"lab_inp\" aria-hidden=\"true\"> <span class=\"ico_comm ico_add\"><\/span> <\/label> <input type=\"file\" id=\"inpFile\" class=\"inp_file\"> <\/div>\n                               <\/div>\n                             <\/div>\n                             <div class=\"box_txtinp\">\n                               <div class=\"item_tfarea\"> <textarea class=\"tf_area\" maxlength=\"500\" placeholder=\"사기 ∙ 사칭 의심 신고 사유를 입력해 주세요.\" style=\"height:20px\"><\/textarea><!-- [개발] 줄바꿈시 인라인스타일 높이값 +20px만큼 늘어나게 조절해주세요.(기본값 20px,2줄 40px ~) -->\n                               <\/div>\n                               <div class=\"count_num\"> <span class=\"screen_out\">현재 글자 수 : <\/span>0\/<span class=\"screen_out\">총 입력 가능 글자 수 : <\/span>500 <\/div>\n                             <\/div>\n                           <\/div>\n                         <\/li>\n                       <\/ul>\n                     <\/div>\n                     <div class=\"area_btn\">\n                         <button type=\"submit\" class=\"btn_submit\" onclick=\"submitReport()\">신고하기<\/button>\n                     <\/div>\n                     <script>\n                     function submitReport() {\n                         \/\/ 선택된 신고 사유 가져오기\n                         const selectedOption = document.querySelector('input[name=\"requestOption\"]:checked');\n                         const reportData = {\n                             type: getReportType(selectedOption),\n                             reason: selectedOption ? selectedOption.nextElementSibling.textContent.trim() : '',\n                             description: getReportDescription(selectedOption)\n                         };\n                         \n                         \/\/ 네이티브로 데이터 전송\n                         if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.reportHandler) {\n                             window.webkit.messageHandlers.reportHandler.postMessage(reportData);\n                         }\n                     }\n\n                     function getReportType(selectedOption) {\n                         if (!selectedOption) return '';\n                         const id = selectedOption.id;\n                         if (id === 'requestOption0') return 'inappropriate_content';\n                         if (id === 'requestOption1') return 'illegal_content';\n                         if (id === 'requestOption2') return 'fraud_report';\n                         return '';\n                     }\n\n                     function getReportDescription(selectedOption) {\n                         if (!selectedOption) return '';\n                         const parent = selectedOption.closest('li');\n                         const textarea = parent.querySelector('textarea');\n                         return textarea ? textarea.value : '';\n                     }\n                     <\/script>\n                 <\/article>\n               <\/main>\n             <\/div>\n           <\/body>\n\n         <\/html>\""
     },
@@ -49442,6 +49181,13 @@
       "value": "5"
     },
     {
+      "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Native\/AssetLink.swift",
+      "kind": "BooleanLiteral",
+      "offset": 369,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Utils\/Store.swift",
       "kind": "StringLiteral",
       "offset": 213,
@@ -49481,7 +49227,7 @@
       "kind": "StringLiteral",
       "offset": 1993,
       "length": 10,
-      "value": "\"26.01.03\""
+      "value": "\"26.01.04\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/ColorFit\/ColorFit.swift",
@@ -50529,49 +50275,49 @@
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Focus\/FocusAd.swift",
       "kind": "StringLiteral",
-      "offset": 1731,
+      "offset": 1759,
       "length": 9,
       "value": "\"content\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Focus\/FocusAd.swift",
       "kind": "StringLiteral",
-      "offset": 1767,
+      "offset": 1795,
       "length": 9,
       "value": "\"trigger\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Focus\/FocusAd.swift",
       "kind": "StringLiteral",
-      "offset": 1804,
+      "offset": 1832,
       "length": 8,
       "value": "\"events\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Focus\/FocusAd.swift",
       "kind": "StringLiteral",
-      "offset": 1834,
+      "offset": 1862,
       "length": 7,
       "value": "\"dspId\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Focus\/FocusAd.swift",
       "kind": "StringLiteral",
-      "offset": 1867,
+      "offset": 1895,
       "length": 5,
       "value": "\"cid\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Focus\/FocusAd.swift",
       "kind": "StringLiteral",
-      "offset": 1899,
+      "offset": 1927,
       "length": 6,
       "value": "\"crid\""
     },
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Focus\/FocusAd.swift",
       "kind": "StringLiteral",
-      "offset": 1931,
+      "offset": 1959,
       "length": 6,
       "value": "\"adid\""
     },
@@ -51670,7 +51416,7 @@
     {
       "filePath": "\/Users\/deploy\/actions-runner\/_work\/ad-fit-ios\/ad-fit-ios\/AdFitSDK\/AdFitSDK\/Models\/Native\/CodableNativeAd.swift",
       "kind": "StringLiteral",
-      "offset": 2022,
+      "offset": 2616,
       "length": 11,
       "value": "\"ckeywords\""
     },
@@ -52251,30 +51997,30 @@
     {
       "filePath": "\/Users\/deploy\/Library\/Developer\/Xcode\/DerivedData\/AdFitSDK-bpvfhkrvzccrmygehwxddtsbtkns\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AdFit-External\/IntermediateBuildFilesPath\/AdFitSDK.build\/Release-iphoneos\/AdFitSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14190,
+      "offset": 14074,
+      "length": 9,
+      "value": "\"btnPlay\""
+    },
+    {
+      "filePath": "\/Users\/deploy\/Library\/Developer\/Xcode\/DerivedData\/AdFitSDK-bpvfhkrvzccrmygehwxddtsbtkns\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AdFit-External\/IntermediateBuildFilesPath\/AdFitSDK.build\/Release-iphoneos\/AdFitSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 14323,
       "length": 25,
       "value": "\"friendFeedVideo\/btnPlay\""
     },
     {
       "filePath": "\/Users\/deploy\/Library\/Developer\/Xcode\/DerivedData\/AdFitSDK-bpvfhkrvzccrmygehwxddtsbtkns\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AdFit-External\/IntermediateBuildFilesPath\/AdFitSDK.build\/Release-iphoneos\/AdFitSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14371,
+      "offset": 14504,
       "length": 29,
       "value": "\"friendFeedVideo\/btnSoundOff\""
     },
     {
       "filePath": "\/Users\/deploy\/Library\/Developer\/Xcode\/DerivedData\/AdFitSDK-bpvfhkrvzccrmygehwxddtsbtkns\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AdFit-External\/IntermediateBuildFilesPath\/AdFitSDK.build\/Release-iphoneos\/AdFitSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14554,
+      "offset": 14687,
       "length": 28,
       "value": "\"friendFeedVideo\/btnSoundOn\""
-    },
-    {
-      "filePath": "\/Users\/deploy\/Library\/Developer\/Xcode\/DerivedData\/AdFitSDK-bpvfhkrvzccrmygehwxddtsbtkns\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AdFit-External\/IntermediateBuildFilesPath\/AdFitSDK.build\/Release-iphoneos\/AdFitSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
-      "kind": "StringLiteral",
-      "offset": 14713,
-      "length": 9,
-      "value": "\"btnPlay\""
     },
     {
       "filePath": "\/Users\/deploy\/Library\/Developer\/Xcode\/DerivedData\/AdFitSDK-bpvfhkrvzccrmygehwxddtsbtkns\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AdFit-External\/IntermediateBuildFilesPath\/AdFitSDK.build\/Release-iphoneos\/AdFitSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",

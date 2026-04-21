@@ -550,19 +550,6 @@ extension AdFitSDK.MultiNativeAdView : AdFitSDK.AdFitNativeAdRenderable {
   @_Concurrency.MainActor @preconcurrency @objc final public func customInfoIconView() -> UIKit.UIImageView?
   #endif
 }
-@propertyWrapper final public class ThreadSafe<Value> {
-  public init(wrappedValue: Value, lock: Foundation.NSLock = NSLock())
-  final public var wrappedValue: Value {
-    get
-    _modify
-  }
-  final public var projectedValue: AdFitSDK.ThreadSafe<Value> {
-    get
-  }
-  @discardableResult
-  final public func withLocked<T>(_ body: (inout Value) -> T) -> T
-  @objc deinit
-}
 public struct Feedback : Swift.Codable {
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws

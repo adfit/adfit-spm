@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		jM69p5ShhTz15EI1SN0DzhyEZRM=
+		QctfgH8NQueMztVbMZnkcggQr20=
 		</data>
 		<key>Headers/AFSDAnimatedImage.h</key>
 		<data>
@@ -46,15 +46,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		DJQNIhCY1UIQlp1Slx3GxNRqluE=
+		0h9kbMBwQUVRYKsMVL9Pxm7Gbu4=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		bSWqpykEvE+pwIn3Hyr39UNA4Yc=
+		gWIupFqH5Y4UWJibDwSlOgHllaQ=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		iuCd3ek4jlKsPdKz3j5Cs+hjpnY=
+		vaRDWthP1yx62pPPM/RPXLJizxA=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -62,19 +62,19 @@
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		iuCd3ek4jlKsPdKz3j5Cs+hjpnY=
+		vaRDWthP1yx62pPPM/RPXLJizxA=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		nJOmrDyPtdPlnYvFblO2MLQ2oi4=
+		f13YyjomigkZxLO/x1yozClUWeM=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		bSWqpykEvE+pwIn3Hyr39UNA4Yc=
+		gWIupFqH5Y4UWJibDwSlOgHllaQ=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		T7TCLQrpfWfDMhWTWMe3v5KYM9A=
+		Kit5/OEB73Hlc6XOf4UczCETPwA=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -82,11 +82,11 @@
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		T7TCLQrpfWfDMhWTWMe3v5KYM9A=
+		Kit5/OEB73Hlc6XOf4UczCETPwA=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Naos75Tz6dew/vlhs0QCfYYOQTM=
+		7xsmrAAOnSk/JF5UDwq+Z11xhtU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -174,7 +174,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			462/oRoQ2R8764s9eM4GAsL84xTkXQQrWVuOTOcvObY=
+			db4cqko4Rh3WczFJ5XK9Vg9CmqgzsTqV94Msp83FlKY=
 			</data>
 		</dict>
 		<key>Headers/AFSDAnimatedImage.h</key>
@@ -244,14 +244,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s1MScvFYeSDJCJopMD69UQcCqDqF6rPoqSqQHioqE3w=
+			xF4iWaxsRJJJpfMFjyNMX1Bw7V+NRjo2sZ5e0NIfDZc=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+WKuIxBSq/NIrGtBV1xA+wF3RYrsb/rs0/ByZXRmngg=
+			nSYJNNgbucJoC0z5wwHvcUegr7igC0JjB8TRd1cmdPU=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -265,28 +265,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+WKuIxBSq/NIrGtBV1xA+wF3RYrsb/rs0/ByZXRmngg=
+			nSYJNNgbucJoC0z5wwHvcUegr7igC0JjB8TRd1cmdPU=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+P9LV/We/3rcAAMU1S8ZGnhm6epH9JhSLWHfei2I1XI=
+			pcQr05klJubv4I1EPhcbUgPEHAXCguZZYOwxQ0OYP5Y=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s1MScvFYeSDJCJopMD69UQcCqDqF6rPoqSqQHioqE3w=
+			xF4iWaxsRJJJpfMFjyNMX1Bw7V+NRjo2sZ5e0NIfDZc=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LfyWFVHj0f3WeHQ1b+TY3ggX9DHEVPLzSQbyi0SqMPQ=
+			1kaVQi+C+au2jHJMd7pfjoUHC1vPp0mtljBPPOtJWCg=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -300,14 +300,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LfyWFVHj0f3WeHQ1b+TY3ggX9DHEVPLzSQbyi0SqMPQ=
+			1kaVQi+C+au2jHJMd7pfjoUHC1vPp0mtljBPPOtJWCg=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			c+7CZQYfUBulPq5p14cK41lLbSbps33ce7zPFtyLKbY=
+			e2BPGFTxQ5W/QwTatqtnvaJFTr3zfbEC9EOJaxEssUM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
