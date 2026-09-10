@@ -29,6 +29,7 @@ import _SwiftConcurrencyShims
 import zlib
 @objc public protocol AdFitNativeAdDelegate : ObjectiveC.NSObjectProtocol {
   @objc optional func nativeAdDidClickAd(_ nativeAd: AdFitSDK.AdFitNativeAd)
+  @objc optional func nativeAdDidImpressAd(_ nativeAd: AdFitSDK.AdFitNativeAd)
 }
 public enum AdActionType {
   case share
@@ -68,32 +69,11 @@ public enum ContentActionType {
   final public func clearAll()
   @objc deinit
 }
-@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency public class BizBoardTemplate : UIKit.UIView {
-  @objc @_Concurrency.MainActor @preconcurrency public static var defaultBackgroundColor: UIKit.UIColor
-  @objc @_Concurrency.MainActor @preconcurrency public static var defaultEdgeInset: UIKit.UIEdgeInsets
-  #if compiler(>=5.3) && $NonescapableTypes
-  @objc @_Concurrency.MainActor @preconcurrency public var bgViewColor: UIKit.UIColor? {
-    @objc get
-    @objc set
-  }
-  #endif
-  @objc @_Concurrency.MainActor @preconcurrency public var bgViewleftMargin: CoreFoundation.CGFloat {
-    @objc get
-    @objc set
-  }
-  @objc @_Concurrency.MainActor @preconcurrency public var bgViewRightMargin: CoreFoundation.CGFloat {
-    @objc get
-    @objc set
-  }
-  @objc @_Concurrency.MainActor @preconcurrency public var bgViewTopMargin: CoreFoundation.CGFloat {
-    @objc get
-    @objc set
-  }
-  @objc @_Concurrency.MainActor @preconcurrency public var bgViewBottomMargin: CoreFoundation.CGFloat {
-    @objc get
-    @objc set
-  }
+@objc @_inheritsConvenienceInitializers @_Concurrency.MainActor @preconcurrency public class BizBoardTemplate : UIKit.UIView {
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
+  #endif
   @objc @_Concurrency.MainActor @preconcurrency public func adHeight(width: CoreFoundation.CGFloat) -> CoreFoundation.CGFloat
   @objc deinit
 }
@@ -471,6 +451,7 @@ public func <= (oprPos: AdFitSDK.VFPositionValue, size: CoreFoundation.CGFloat)
   @objc optional func adViewDidReceiveAd(_ bannerAdView: AdFitSDK.AdFitBannerAdView)
   @objc optional func adViewDidFailToReceiveAd(_ bannerAdView: AdFitSDK.AdFitBannerAdView, error: any Swift.Error)
   @objc optional func adViewDidClickAd(_ bannerAdView: AdFitSDK.AdFitBannerAdView)
+  @objc optional func adViewDidImpressAd(_ bannerAdView: AdFitSDK.AdFitBannerAdView)
 }
 precedencegroup AnchorPriorityOperatorPrecedence {
   associativity: left
@@ -510,46 +491,6 @@ final public class SuperboardPopUp {
   #endif
   @objc deinit
 }
-public enum MultiAdTheme : Swift.String {
-  case light
-  case dark
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init?(rawValue: Swift.String)
-  #endif
-  public typealias RawValue = Swift.String
-  public var rawValue: Swift.String {
-    get
-  }
-}
-@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency final public class MultiNativeAdView : UIKit.UIView {
-  @_Concurrency.MainActor @preconcurrency final public func estimateHeight(width: CoreFoundation.CGFloat) -> CoreFoundation.CGFloat
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
-  @objc deinit
-}
-extension AdFitSDK.MultiNativeAdView {
-  @_Concurrency.MainActor @preconcurrency final public func setUpStyle(isDarkMode: Swift.Bool)
-}
-extension AdFitSDK.MultiNativeAdView : AdFitSDK.AdFitNativeAdRenderable {
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc final public func adTitleLabel() -> UIKit.UILabel?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc final public func adCallToActionButton() -> UIKit.UIButton?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc final public func adProfileNameLabel() -> UIKit.UILabel?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc final public func adProfileIconView() -> UIKit.UIImageView?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc final public func adMediaView() -> AdFitSDK.AdFitMediaView?
-  #endif
-  @_Concurrency.MainActor @preconcurrency @objc final public func isContainerClickable() -> Swift.Bool
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc final public func customInfoIconView() -> UIKit.UIImageView?
-  #endif
-}
 public struct Feedback : Swift.Codable {
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
@@ -572,6 +513,8 @@ extension AdFitSDK.AdFeedbackHandler {
   public static func reportText() -> Swift.String
   public static func interestedMessage() -> Swift.String
   public static func notInterestedMessage() -> Swift.String
+  public static func notInterestedActionMessage() -> Swift.String
+  public static func sameAdHiddenMessage() -> Swift.String
   public static func adSettingsText() -> Swift.String
 }
 extension UIKit.UIView {
@@ -660,8 +603,28 @@ extension AVKit.AVPlayerViewController {
   @objc @_Concurrency.MainActor @preconcurrency public init(clientId: Swift.String, adUnitSize: Swift.String)
   @objc @_Concurrency.MainActor @preconcurrency public init(clientId: Swift.String)
   @objc deinit
+  @_Concurrency.MainActor @preconcurrency @objc override final public func didMoveToWindow()
   @_Concurrency.MainActor @preconcurrency @objc override final public func addSubview(_ view: UIKit.UIView)
   @objc @_Concurrency.MainActor @preconcurrency final public func loadAd()
+}
+@objc @_inheritsConvenienceInitializers @_Concurrency.MainActor @preconcurrency final public class QuickViewMediaView : UIKit.UIView {
+  @objc @_Concurrency.MainActor @preconcurrency final public var mediaType: AdFitSDK.AdFitMediaType {
+    @objc get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @_Concurrency.MainActor @preconcurrency final public var mainImage: UIKit.UIImage? {
+    @objc get
+  }
+  #endif
+  @_Concurrency.MainActor @preconcurrency @objc override final public var isAccessibilityElement: Swift.Bool {
+    @objc get
+    @objc set
+  }
+  @objc deinit
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
+  #endif
 }
 @objc @_inheritsConvenienceInitializers @_Concurrency.MainActor @preconcurrency open class VirtualLayout : UIKit.UIView {
   @_Concurrency.MainActor @preconcurrency @objc override dynamic open func sizeThatFits(_ size: CoreFoundation.CGSize) -> CoreFoundation.CGSize
@@ -706,6 +669,7 @@ public struct ManualControlOptions {
 @objc @_inheritsConvenienceInitializers final public class AdFit : ObjectiveC.NSObject {
   @objc public static var videoPlayPolicy: AdFitSDK.AdFitVideoPlayPolicy
   @objc public static var isTVA: Swift.Bool
+  public static var testMode: Swift.Bool?
   @objc final public class func configInit()
   @objc public static func register(webView: WebKit.WKWebView)
   public static func unRegister(webView: WebKit.WKWebView)
@@ -749,6 +713,10 @@ public enum SizeClassType {
   case landscape
   case custom(AdFitSDK.SizeClassType.Width, AdFitSDK.SizeClassType.Height, AdFitSDK.SizeClassType.Direction?)
 }
+@objc @_hasMissingDesignatedInitializers public class BaseNativeAdLoader : ObjectiveC.NSObject {
+  @objc deinit
+}
+@available(*, deprecated, message: "BizBoardTemplatePresentableView는 더 이상 사용되지 않습니다. BizBoardTemplate을 사용하세요.")
 @_Concurrency.MainActor @preconcurrency public struct BizBoardTemplatePresentableView : SwiftUI.UIViewRepresentable {
   @_Concurrency.MainActor @preconcurrency public init(clientId: Swift.String, refresh: SwiftUICore.Binding<Swift.Bool>)
   @_Concurrency.MainActor @preconcurrency public func makeUIView(context: AdFitSDK.BizBoardTemplatePresentableView.Context) -> AdFitSDK.BizBoardTemplate
@@ -769,7 +737,9 @@ public enum SizeClassType {
     @objc public func nativeAdDidClickAd(_ nativeAd: AdFitSDK.AdFitNativeAd)
     @objc deinit
   }
+  @available(*, deprecated, message: "BizBoardTemplatePresentableView는 더 이상 사용되지 않습니다. BizBoardTemplate을 사용하세요.")
   public typealias Body = Swift.Never
+  @available(*, deprecated, message: "BizBoardTemplatePresentableView는 더 이상 사용되지 않습니다. BizBoardTemplate을 사용하세요.")
   public typealias UIViewType = AdFitSDK.BizBoardTemplate
 }
 extension AdFitSDK.BizBoardTemplatePresentableView {
@@ -920,6 +890,7 @@ postfix public func % (val: Swift.Int) -> AdFitSDK.Weight
     @objc get
   }
   @objc @_Concurrency.MainActor @preconcurrency public init(adUnitId: Swift.String)
+  @_Concurrency.MainActor @preconcurrency @objc override final public func didMoveToWindow()
   @objc @_Concurrency.MainActor @preconcurrency weak final public var rootViewController: UIKit.UIViewController?
   @objc @_Concurrency.MainActor @preconcurrency final public func loadAd()
   @objc deinit
@@ -966,7 +937,8 @@ extension AdFitSDK.AdFitBannerPresentableView {
   
   #endif
 }
-@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency public class BizBoardCell : UIKit.UITableViewCell {
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @available(*, deprecated, message: "BizBoardCell은 더 이상 사용되지 않습니다. BizBoardTemplate을 사용하세요.")
+@_Concurrency.MainActor @preconcurrency public class BizBoardCell : UIKit.UITableViewCell {
   @objc @_Concurrency.MainActor @preconcurrency public static var defaultBackgroundColor: UIKit.UIColor
   @objc @_Concurrency.MainActor @preconcurrency public static var defaultEdgeInset: UIKit.UIEdgeInsets
   #if compiler(>=5.3) && $NonescapableTypes
@@ -1104,31 +1076,52 @@ extension ObjectiveC.Selector : AdFitSDK.StringRepresentable {
   @objc optional func didReceivedAd(_ viewModel: AdFitSDK.NasAdViewModel)
   @objc optional func didFailToReceiveAd(error: any Swift.Error)
 }
+public enum MultiAdTheme : Swift.String {
+  case light
+  case dark
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency final public class MultiNativeAdView : UIKit.UIView {
+  @_Concurrency.MainActor @preconcurrency final public func estimateHeight(width: CoreFoundation.CGFloat) -> CoreFoundation.CGFloat
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  @objc deinit
+}
+extension AdFitSDK.MultiNativeAdView {
+  @_Concurrency.MainActor @preconcurrency final public func setUpStyle(isDarkMode: Swift.Bool)
+}
+extension AdFitSDK.MultiNativeAdView : AdFitSDK.AdFitNativeAdRenderable {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc final public func adTitleLabel() -> UIKit.UILabel?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc final public func adCallToActionButton() -> UIKit.UIButton?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc final public func adProfileNameLabel() -> UIKit.UILabel?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc final public func adProfileIconView() -> UIKit.UIImageView?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc final public func adMediaView() -> AdFitSDK.AdFitMediaView?
+  #endif
+  @_Concurrency.MainActor @preconcurrency @objc final public func isContainerClickable() -> Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc final public func customInfoIconView() -> UIKit.UIImageView?
+  #endif
+}
 @objc final public class NasAdLoader : ObjectiveC.NSObject {
   @objc weak final public var delegate: (any AdFitSDK.NasAdLoaderDelegate)?
   @objc final public var desiredMediaWidth: CoreFoundation.CGFloat
   @objc public init(adUnitId: Swift.String)
   @objc final public func loadAd()
   @objc deinit
-}
-@objc @_inheritsConvenienceInitializers @_Concurrency.MainActor @preconcurrency final public class QuickViewMediaView : UIKit.UIView {
-  @objc @_Concurrency.MainActor @preconcurrency final public var mediaType: AdFitSDK.AdFitMediaType {
-    @objc get
-  }
-  #if compiler(>=5.3) && $NonescapableTypes
-  @objc @_Concurrency.MainActor @preconcurrency final public var mainImage: UIKit.UIImage? {
-    @objc get
-  }
-  #endif
-  @_Concurrency.MainActor @preconcurrency @objc override final public var isAccessibilityElement: Swift.Bool {
-    @objc get
-    @objc set
-  }
-  @objc deinit
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
-  #endif
 }
 @_Concurrency.MainActor @preconcurrency public struct BannerSizeModifier : SwiftUICore.ViewModifier {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -1280,9 +1273,6 @@ extension AdFitSDK.AdFitMediaType : Swift.RawRepresentable {}
 extension AdFitSDK.AdFitVideoPlayPolicy : Swift.Equatable {}
 extension AdFitSDK.AdFitVideoPlayPolicy : Swift.Hashable {}
 extension AdFitSDK.AdFitVideoPlayPolicy : Swift.RawRepresentable {}
-extension AdFitSDK.MultiAdTheme : Swift.Equatable {}
-extension AdFitSDK.MultiAdTheme : Swift.Hashable {}
-extension AdFitSDK.MultiAdTheme : Swift.RawRepresentable {}
 extension AdFitSDK.PopUpAdTemplateView : Swift.Sendable {}
 extension AdFitSDK.SizeClassType.Width : Swift.Equatable {}
 extension AdFitSDK.SizeClassType.Width : Swift.Hashable {}
@@ -1290,6 +1280,7 @@ extension AdFitSDK.SizeClassType.Height : Swift.Equatable {}
 extension AdFitSDK.SizeClassType.Height : Swift.Hashable {}
 extension AdFitSDK.SizeClassType.Direction : Swift.Equatable {}
 extension AdFitSDK.SizeClassType.Direction : Swift.Hashable {}
+@available(*, deprecated, message: "BizBoardTemplatePresentableView는 더 이상 사용되지 않습니다. BizBoardTemplate을 사용하세요.")
 extension AdFitSDK.BizBoardTemplatePresentableView : Swift.Sendable {}
 extension AdFitSDK.AdditionalAdEventType : Swift.Equatable {}
 extension AdFitSDK.AdditionalAdEventType : Swift.Hashable {}
@@ -1299,6 +1290,9 @@ extension AdFitSDK.AdMotionPlayType : Swift.Hashable {}
 extension AdFitSDK.AdMotionPlayType : Swift.RawRepresentable {}
 extension AdFitSDK.AdFitBannerPresentableView : Swift.Sendable {}
 extension AdFitSDK.NASPresentableView : Swift.Sendable {}
+extension AdFitSDK.MultiAdTheme : Swift.Equatable {}
+extension AdFitSDK.MultiAdTheme : Swift.Hashable {}
+extension AdFitSDK.MultiAdTheme : Swift.RawRepresentable {}
 extension AdFitSDK.BannerSizeModifier : Swift.Sendable {}
 extension AdFitSDK.Visibility : Swift.Equatable {}
 extension AdFitSDK.Visibility : Swift.Hashable {}

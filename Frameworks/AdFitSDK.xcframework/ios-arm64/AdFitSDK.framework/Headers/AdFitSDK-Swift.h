@@ -442,6 +442,8 @@ SWIFT_CLASS("_TtC8AdFitSDK17AdFitBannerAdView")
 /// <code>AdFitBannerAdView</code> 객체
 - (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId OBJC_DESIGNATED_INITIALIZER;
 /// :nodoc:
+- (void)didMoveToWindow;
+/// :nodoc:
 - (void)addSubview:(UIView * _Nonnull)view;
 /// 배너 광고를 요청합니다.
 - (void)loadAd;
@@ -467,6 +469,14 @@ SWIFT_PROTOCOL("_TtP8AdFitSDK25AdFitBannerAdViewDelegate_")
 /// \param bannerAdView 클릭 이벤트가 발생한 배너 광고 뷰 객체
 ///
 - (void)adViewDidClickAd:(AdFitBannerAdView * _Nonnull)bannerAdView;
+/// 배너 광고가 사용자에게 유효 노출(viewable impression) 되었을 때 호출됩니다.<br>
+/// 광고 노출 기준에 따라, 노출 기준을 판단합니다.<br>
+/// 배너 광고는 갱신(refresh)으로 새로운 광고가 로드되므로, 로드된 광고 1건당 1회씩 호출됩니다.
+/// note:
+/// 이 메서드는 main queue 에서 호출됩니다.
+/// \param bannerAdView 노출 이벤트가 발생한 배너 광고 뷰 객체
+///
+- (void)adViewDidImpressAd:(AdFitBannerAdView * _Nonnull)bannerAdView;
 @end
 
 SWIFT_CLASS("_TtC8AdFitSDK18SuperboardBaseView")
@@ -491,6 +501,8 @@ SWIFT_CLASS("_TtC8AdFitSDK17AdFitFlexibleView")
 /// returns:
 /// <code>AdFitFlexibleView</code> 객체
 - (nonnull instancetype)initWithAdUnitId:(NSString * _Nonnull)adUnitId OBJC_DESIGNATED_INITIALIZER;
+/// :nodoc:
+- (void)didMoveToWindow;
 /// 광고주 페이지를 표시할 때 사용될 부모 뷰 컨트롤러.<br>
 /// 별도로 할당하지 않는 경우 SDK에서 자체적으로 가장 적당한 뷰 컨트롤러를 탐색하여 사용합니다.
 @property (nonatomic, weak) UIViewController * _Nullable rootViewController;
@@ -713,6 +725,16 @@ SWIFT_PROTOCOL("_TtP8AdFitSDK21AdFitNativeAdDelegate_")
 /// \param nativeAd 클릭 이벤트가 발생한 네이티브 광고 객체
 ///
 - (void)nativeAdDidClickAd:(AdFitNativeAd * _Nonnull)nativeAd;
+/// 네이티브 광고가 사용자에게 유효 노출(viewable impression) 되었을 때 호출됩니다.<br>
+/// 광고 노출 기준에 따라, 노출 기준을 판단합니다.<br>
+/// 광고 1건당 1회만 호출됩니다.
+/// note:
+/// 이 메서드는 main queue 에서 호출됩니다.
+/// note:
+/// 내부 매체 전용 API인 비즈보드 템플릿 바인딩을 사용한 경우에도 동일하게 이 메서드가 호출됩니다.
+/// \param nativeAd 노출 이벤트가 발생한 네이티브 광고 객체
+///
+- (void)nativeAdDidImpressAd:(AdFitNativeAd * _Nonnull)nativeAd;
 @end
 
 @protocol AdFitNativeAdLoaderDelegate;
@@ -751,14 +773,6 @@ SWIFT_CLASS("_TtC8AdFitSDK19AdFitNativeAdLoader")
 ///   </li>
 /// </ul>
 @property (nonatomic) CGFloat desiredMediaWidth;
-/// 네이티브 광고 객체를 초기화 합니다.
-/// \param clientId 광고단위 ID
-///
-/// \param count 요청할 광고 개수, 기본값은 1.
-///
-///
-/// returns:
-/// <code>AdFitNativeAd</code> 객체
 - (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId count:(NSInteger)count userObject:(UserObject * _Nullable)userObject contentObject:(ContentObject * _Nullable)contentObject OBJC_DESIGNATED_INITIALIZER;
 /// 네이티브 광고를 요청합니다.
 /// note:
@@ -810,8 +824,29 @@ typedef SWIFT_ENUM(NSInteger, AdMotionPlayType, open) {
   AdMotionPlayTypeStillCut = 2,
 };
 
+/// <code>NativeAdRepository</code>를 사용하는 Loader의 공통 베이스 클래스.
+/// 자식 Loader 작성 시:
+/// <ul>
+///   <li>
+///     <code>init</code>에서 <code>super.init(adUnitId:type:)</code> 호출 → 진단 활성화 + AdRegistry 등록 자동 처리
+///   </li>
+///   <li>
+///     <code>loadAd</code> 진입부에서 <code>recordLoadAdIfNeeded()</code> 호출 → 호출 시각 기록
+///   </li>
+///   <li>
+///     응답 광고 배열에 대해 <code>propagate(to:)</code> 호출 → registryId 일괄 전파
+///   </li>
+/// </ul>
+/// public 자식 클래스가 상속할 수 있도록 클래스 자체는 public 이지만,
+/// init / 메서드는 internal로만 노출해 외부 SDK 사용자가 직접 인스턴스화하거나 호출할 수 없도록 한다.
+SWIFT_CLASS("_TtC8AdFitSDK18BaseNativeAdLoader")
+@interface BaseNativeAdLoader : NSObject
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
 @class UIColor;
-SWIFT_CLASS("_TtC8AdFitSDK12BizBoardCell")
+SWIFT_CLASS("_TtC8AdFitSDK12BizBoardCell") SWIFT_DEPRECATED_MSG("BizBoardCell은 더 이상 사용되지 않습니다. BizBoardTemplate을 사용하세요.")
 @interface BizBoardCell : UITableViewCell
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, strong) UIColor * _Nonnull defaultBackgroundColor;)
 + (UIColor * _Nonnull)defaultBackgroundColor SWIFT_WARN_UNUSED_RESULT;
@@ -839,19 +874,11 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) UIEdgeInsets defaultEdgeInset;
 
 SWIFT_CLASS("_TtC8AdFitSDK16BizBoardTemplate")
 @interface BizBoardTemplate : UIView
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, strong) UIColor * _Nonnull defaultBackgroundColor;)
-+ (UIColor * _Nonnull)defaultBackgroundColor SWIFT_WARN_UNUSED_RESULT;
-+ (void)setDefaultBackgroundColor:(UIColor * _Nonnull)value;
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class) UIEdgeInsets defaultEdgeInset;)
-+ (UIEdgeInsets)defaultEdgeInset SWIFT_WARN_UNUSED_RESULT;
-+ (void)setDefaultEdgeInset:(UIEdgeInsets)value;
-@property (nonatomic, strong) UIColor * _Nullable bgViewColor;
-@property (nonatomic) CGFloat bgViewleftMargin;
-@property (nonatomic) CGFloat bgViewRightMargin;
-@property (nonatomic) CGFloat bgViewTopMargin;
-@property (nonatomic) CGFloat bgViewBottomMargin;
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
-- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+/// 광고 뷰의 너비에 맞는 높이를 계산해 반환합니다.
+/// \param width 광고 뷰의 너비
+///
 - (CGFloat)adHeightWithWidth:(CGFloat)width SWIFT_WARN_UNUSED_RESULT;
 @end
 
