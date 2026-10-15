@@ -944,7 +944,6 @@ SWIFT_CLASS("_TtC8AdFitSDK17MultiNativeAdView")
 - (UIImageView * _Nullable)adProfileIconView SWIFT_WARN_UNUSED_RESULT;
 - (AdFitMediaView * _Nullable)adMediaView SWIFT_WARN_UNUSED_RESULT;
 - (BOOL)isContainerClickable SWIFT_WARN_UNUSED_RESULT;
-- (UIImageView * _Nullable)customInfoIconView SWIFT_WARN_UNUSED_RESULT;
 @end
 
 @protocol NasAdLoaderDelegate;

@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		+1qCAOUTk7R2HUN9oLnWW8oSLj8=
+		qhuR+MFBuWfz7RPLr95ATHwWQtQ=
 		</data>
 		<key>Headers/AFSDAnimatedImage.h</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Headers/AdFitSDK-Swift.h</key>
 		<data>
-		div3VTOutJnwUWInYvTefsg9tVY=
+		e5jrJRVZwAwv0fX3SSzHZ7HSykQ=
 		</data>
 		<key>Headers/AdFitSDK.h</key>
 		<data>
@@ -46,47 +46,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		leOQrhEIfMfoKjLda2D2eJLbfOc=
+		r2ptlrZc26OnflDiIHEJ4mSN8po=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		nPwkfih9T8Za8nqEMlaZX5WE5OQ=
+		ZJwSQCNXWJCwBne8AIeNJYBNZTE=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		oE8EYm9U5ns2zjzxaN2jFnuxBeY=
+		Whxj9zJNSiWpBJ+z6bquMamMjC4=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		qKwTEzSI5NMJS2v2XOuy7InEtLM=
+		9DdvyALd8AEmxAdB3OhsWaOal7Q=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		oE8EYm9U5ns2zjzxaN2jFnuxBeY=
+		Whxj9zJNSiWpBJ+z6bquMamMjC4=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		TYWQU7jw3sg2NyfMT020bGEg8Hc=
+		xAzb55MnYWDIp62n5B93cOtwXS0=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		nPwkfih9T8Za8nqEMlaZX5WE5OQ=
+		ZJwSQCNXWJCwBne8AIeNJYBNZTE=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		33uDIY+4Oq2xEwPgHSINCNxk/tc=
+		RCZSK0f/7Rgeu8pVceUFK8ao6DE=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		XnOQ0D8Ps/BcxyZns2ZvNxJFq7I=
+		71ArivjBstNc8CcyHx4ZX0aoA7Y=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		33uDIY+4Oq2xEwPgHSINCNxk/tc=
+		RCZSK0f/7Rgeu8pVceUFK8ao6DE=
 		</data>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		uHu2/lHdj3RcHalIbn46CKKIMxk=
+		usmDbmQVgODSekrZ3OPdK24N6OI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -120,7 +120,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			F0gfxnK6jX8JU2JFYlHq3p/dV+c=
+			Xx/y4yJa1sHvkisgsOrxllTxHzI=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -129,7 +129,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			utK806kDTBy/BT4XL1pFrp9cAjU=
+			1db+b81sEnwk+YVWpsmKTJ7PSMw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -138,7 +138,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YopQseAzoq8KBjSRDmWxdcFGJyo=
+			sLAsJYLX//uacVhZ0hZOz94P+9A=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -174,7 +174,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tCD/b6bld0xQTO57ooitMSgBGvx64MUIn120xKjDJLI=
+			y3/3/ibVBEtKcSVrlE7yNv/DCnKfydkdZ9OnwXlXar4=
 			</data>
 		</dict>
 		<key>Headers/AFSDAnimatedImage.h</key>
@@ -216,7 +216,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8m8xkazYs2j+EQrBhJvFa12zmpeXJcn+jZj/AZjXmJU=
+			7+mh8OLjPasXhj+g4GbiuGxhUkwukTTSuDQ3h32hNFo=
 			</data>
 		</dict>
 		<key>Headers/AdFitSDK.h</key>
@@ -244,70 +244,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			K8SJSSULTb3AmMCLrkjN6gUfoghq3189rxkc968d384=
+			rHG+BJo3C1ac8PsnslYsioynwJ2wd4dhtezenDg5CRI=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xMXFQIB8+QSA1AU07Ueacu7wsWalYw4xsnCoaP2T5Uk=
+			0pyIgLG8VSdbdyX5yGd/+1BYK5LPrXCiNrzL3EpAdBs=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LBZvh0mU2GBmqQUl+DHGJx2sQUBabeZu8HgxvpROvV4=
+			7Pvj3LtP1Lr9LDVeQbSf7KKLvx/9qmPKKr773BQzEaM=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xMXFQIB8+QSA1AU07Ueacu7wsWalYw4xsnCoaP2T5Uk=
+			0pyIgLG8VSdbdyX5yGd/+1BYK5LPrXCiNrzL3EpAdBs=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kyBLv34v5kUvTz797sqHw80kCDTkvFgV4f1e6dKuycQ=
+			1RqEwGyggl16uN+CqJYE7EOnFyqYriYPiDSPgceWt00=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K8SJSSULTb3AmMCLrkjN6gUfoghq3189rxkc968d384=
+			rHG+BJo3C1ac8PsnslYsioynwJ2wd4dhtezenDg5CRI=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mQYoBh5Xf77pVQujwATBKU8Z8fze1USkyOV0tna69yk=
+			StoG4m+3AtCYzN+EFqBet25gBp6jLJWE/ta8HqOYSXQ=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pGvF28lGSEiuhcZWVFTvDVJHPs+t78sBKPOPT3mIck0=
+			5wedTxhbHAvWIz1i2a0ei62o0kHRBT5scoIEHLziQbE=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mQYoBh5Xf77pVQujwATBKU8Z8fze1USkyOV0tna69yk=
+			StoG4m+3AtCYzN+EFqBet25gBp6jLJWE/ta8HqOYSXQ=
 			</data>
 		</dict>
 		<key>Modules/AdFitSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			My5sN9krzfT3aG20wHM4gtnPiLuRrFebhE5J6D3j6a8=
+			Zcjv5FgTT2g/yrU7McuLi0oBeM7nA6ApnZHXdozdAOA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -363,7 +363,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xAuWy6LHqOsP0bo3tTXfDrV/yV5DgJwGcP3BMGu4Em4=
+			m+yNnSmsex3FeCyar6X7j2j0cs8YlM8mn4MvaEpM/4M=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -372,7 +372,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7Y+SYjVfEbTUWh30H700qsn5l54tZwuTUGzie5rGu6A=
+			Np16v+cYumb+FQ5rH2Yvzrngyw3J2kvfhSJQ0VILkNc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -381,7 +381,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rQNBk1yvs7Oz5n/6kDJwlfBdwgs//MatQQjB5n5BlLE=
+			8h3rvfNebY1W4mzfAFrKUpNEpVKgSfVe8hi2x8MfojM=
 			</data>
 			<key>optional</key>
 			<true/>
