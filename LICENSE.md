@@ -46,14 +46,6 @@ Copyright (c) 2019 Indragie Karunaratne
 
 MIT License
 
- **KSCrash**
-
-https://github.com/kstenerud/kscrash
-
-Copyright 2012 Karl Stenerud
-
-MIT License
-
  **libextobjc**
 
 https://github.com/jspahrsummers/libextobjc
